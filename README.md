@@ -1,8 +1,8 @@
 
 #### PhD Researcher in Bioinformatics and Computational Biology
-![https://mattamoo.github.io](https://img.shields.io/badge/website-mattamoo.github.io-blue)
-![https://github.com/mattamoo](https://img.shields.io/badge/github-mattamoo-green)
-![matthewamoo26@rcsi.com](https://img.shields.io/badge/email-red)
+[![Website](https://img.shields.io/badge/website-mattamoo.github.io-blue)](https://mattamoo.github.io)
+[![GitHub](https://img.shields.io/badge/github-mattamoo-green)](https://github.com/mattamoo)
+[![Email](https://shields.io)](mailto:matthewamoo26@rcsi.com)
 
 ## About Me
 I’m a PhD student at the Royal College of Surgeons in Ireland (RCSI), based in the Endocrine Oncology Research Group, under the supervision of Prof. Leonie Young and Dr. Damir Vareslija. My PhD is funded by Precision Oncology Ireland.
