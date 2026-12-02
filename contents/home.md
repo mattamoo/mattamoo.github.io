@@ -6,7 +6,7 @@ He is currently a 1st year PhD student in the Endocrine Oncology research group 
 
 #### Contact
 
-Email: matthewamoo26[at]rcsi.com
+Email: matthewamoo26@rcsi.com
 
 #### Education
 Ph.D., Bioinformatics and Computational Biology, Royal College of Surgeons, 2026-Present
