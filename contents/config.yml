@@ -6,13 +6,13 @@ backgrounds:
   - static/assets/background/background_1.jpeg
 background-interval-ms: 7000
 background-overlay: 0.52
-copyright-text: '&copy; Sen Li 2023-2026. All Rights Reserved.'
+copyright-text: '&copy; Matthew Amoo 2026. All Rights Reserved.'
 github-link:
   text: Github
   href: https://github.com/mattamoo
 license-link:
   text: License
-  href: https://github.com/senli1073/senli1073.github.io/blob/main/LICENSE
+  href: https://github.com/mattamoo/mattamop.github.io/blob/main/LICENSE
 sections:
   - id: home
     nav: HOME

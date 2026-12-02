@@ -9,8 +9,8 @@ He is currently a 1st year PhD student in the Endocrine Oncology research group 
 Email: matthewamoo26@rcsi.com
 
 #### Education
-Ph.D., Bioinformatics and Computational Biology, Royal College of Surgeons, 2026-Present
-M.Sc, Bioinformatics and Computational Biology, University College Cork, 2025—2026.\
+Ph.D., Bioinformatics and Computational Biology, Royal College of Surgeons, 2026-Present\
+M.Sc, Bioinformatics and Computational Biology, University College Cork, 2025—2026\
 B.Sc, Biomedical Science, Maynooth University, 2021-2025
 #### Research Interests
 Breast Cancer Brain Metastasis, Cancer multi-omics; Machine Learning 
