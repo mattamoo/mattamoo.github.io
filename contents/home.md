@@ -1,16 +1,16 @@
 
 
-[![senli1073](https://img.shields.io/badge/senli1073-github-blue?logo=github)](https://github.com/senli1073)
+[![mattamoo](https://img.shields.io/badge/mattamoo-github-blue?logo=github)](https://github.com/mattamoo)
 
-He is currently a Fellow in the Department of Earth and Planetary Sciences (EPS) at Harvard University.
+He is currently a 1st year PhD student in the Endocrine Oncology research group at Royal College of Surgeons in Ireland (RCSI).
 
 #### Contact
 
-Email: user[at]fas.harvard.edu
+Email: matthewamoo26[at]rcsi.com
 
 #### Education
-M.E., Computer Science and Technology, China University of Mining and Technology, 2022—2025.\
-B.E., Data Science and Big Data Technology, China University of Mining and Technology, 2018—2022.
-
+Ph.D., Bioinformatics and Computational Biology, Royal College of Surgeons, 2026-Present
+M.Sc, Bioinformatics and Computational Biology, University College Cork, 2025—2026.\
+B.Sc, Biomedical Science, Maynooth University, 2021-2025
 #### Research Interests
-Machine Learning for Seismology; Foundation Model; Observational Seismology; Microseismic Monitoring
+Breast Cancer Brain Metastasis, Cancer multi-omics; Machine Learning 
