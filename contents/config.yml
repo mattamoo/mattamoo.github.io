@@ -3,6 +3,7 @@ page-top-title: Matt Amoo
 top-section-bg-text: Bioinformatics and Computational Biology
 backgrounds:
   - static/assets/background/RCSI_image.jpg
+  - static/assets/background/RCSI_image_2.jpg
 background-interval-ms: 7000
 background-overlay: 0.52
 copyright-text: '&copy; Matthew Amoo 2026. All Rights Reserved.'
