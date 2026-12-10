@@ -262,3 +262,95 @@ section .main-body {
         animation: none;
     }
 }
+
+/* =========================================
+   MATTHEW'S WEBSITE — MIDNIGHT TEAL THEME
+   ========================================= */
+
+:root {
+    --h-title-color: #183B4E;
+
+    --bs-blue: #286477;
+    --bs-primary: #286477;
+    --bs-primary-rgb: 40, 100, 119;
+
+    --bs-link-color: #267E78;
+    --bs-link-hover-color: #183B4E;
+
+    --top-section-overlay: 0.48;
+}
+
+/* Main page */
+body {
+    background: #FFFFFF;
+    color: #344B54;
+}
+
+/* Navigation */
+.header {
+    border-bottom: 2px solid #3B9C91;
+}
+
+.header .navbar-brand,
+.header .nav-link {
+    color: #183B4E;
+}
+
+.header .nav-link:hover,
+.header .navbar-brand:hover {
+    color: #3B9C91;
+}
+
+/* Section headings */
+section header h2 {
+    color: #183B4E;
+}
+
+/* Profile / introduction section */
+.bg-gradient-primary-to-secondary-light {
+    background: linear-gradient(
+        135deg,
+        #FFFFFF 0%,
+        #F5F9F8 100%
+    ) !important;
+}
+
+/* Publications / alternate sections */
+.bg-gradient-primary-to-secondary-gray {
+    background: linear-gradient(
+        135deg,
+        #EAF3F1 0%,
+        #F3F7F6 100%
+    ) !important;
+}
+
+/* Links */
+a {
+    color: #267E78;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #183B4E;
+}
+
+/* Footer */
+.bg-bottom {
+    background: linear-gradient(
+        120deg,
+        #183B4E,
+        #286477
+    ) !important;
+}
+
+/* Profile image */
+#avatar img {
+    border: 3px solid #FFFFFF;
+    border-radius: 8px;
+}
+
+/* Selection highlight */
+::selection {
+    background: #B8DED7;
+    color: #183B4E;
+}
