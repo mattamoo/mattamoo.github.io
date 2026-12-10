@@ -1,6 +1,6 @@
 title: Matt Amoo's Homepage
 page-top-title: Personal Website
-top-section-bg-text: Matt Amoo
+top-section-bg-text: Welcome!
 backgrounds:
   - static/assets/background/RCSI_image.jpg
   - static/assets/background/RCSI_image_2.jpg
@@ -12,7 +12,7 @@ github-link:
   href: https://github.com/mattamoo
 license-link:
   text: License
-  href: https://github.com/mattamoo/mattamop.github.io/blob/main/LICENSE
+  href: https://github.com/mattamoo/mattamoo.github.io/blob/main/LICENSE
 sections:
   - id: home
     nav: HOME
