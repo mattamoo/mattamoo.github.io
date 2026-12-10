@@ -2,15 +2,20 @@
 
 [![mattamoo](https://img.shields.io/badge/mattamoo-github-blue?logo=github)](https://github.com/mattamoo)
 
-He is currently a 1st year PhD student in the Endocrine Oncology research group at Royal College of Surgeons in Ireland (RCSI).
+# Hey there! I'm Matt 👋
 
-#### Contact
+Welcome to my personal website!
 
-Email: matthewamoo26@rcsi.com
+I'm a first-year PhD researcher in the Endocrine Oncology Research Group at the Royal College of Surgeons in Ireland (RCSI), where my research focuses on understanding homologous recombination deficiency (HRD) beyond BRCA in breast cancer brain metastases.
 
-#### Education
-Ph.D., Bioinformatics and Computational Biology, Royal College of Surgeons, 2026-Present\
-M.Sc, Bioinformatics and Computational Biology, University College Cork, 2025—2026\
-B.Sc, Biomedical Science, Maynooth University, 2021-2025
-#### Research Interests
-Breast Cancer Brain Metastasis, Cancer multi-omics; Machine Learning 
+**So, what does that actually mean?**
+
+Our cells constantly experience damage to their DNA, and they rely on specialised repair mechanisms to fix it. One of these is called *homologous recombination*, which helps repair potentially harmful breaks in DNA.
+
+In some cancers, this repair mechanism becomes defective, a condition known as homologous recombination deficiency (HRD). While HRD is often associated with mutations in genes such as BRCA1 and BRCA2, it can also arise through other mechanisms.
+
+My research aims to understand why some breast cancers that spread to the brain develop HRD, particularly when there are no obvious alterations in BRCA or other well-known DNA repair genes.
+
+To investigate this, I'll be using a multi-omics approach, bringing together different types of molecular data, including genomic, transcriptomic and epigenetic information. By integrating these datasets, I hope to uncover the biological mechanisms driving HRD and identify potential vulnerabilities that could ultimately be exploited through targeted therapies.
+
+

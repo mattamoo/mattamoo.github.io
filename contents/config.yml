@@ -1,6 +1,6 @@
 title: Matt Amoo's Homepage
-page-top-title: Matt Amoo
-top-section-bg-text: Bioinformatics and Computational Biology
+page-top-title: Personal Website
+top-section-bg-text: Matt Amoo
 backgrounds:
   - static/assets/background/RCSI_image.jpg
   - static/assets/background/RCSI_image_2.jpg
@@ -18,7 +18,23 @@ sections:
     nav: HOME
     title: Matt Amoo
     href: '#page-top' # Default to '#<id>' if not specified
+  - id: education
+    nav: EDUCATION
+    title: EDUCATION
+    icon: bifile-text-fill
+  - id:  research_interests
+    nav: RESEARCH INTERESTS
+    title: RESEARCH INTERESTS
+    icon: bifile-text-fill
+  - id: skills
+    nav: SKILLS
+    title: SKILLS
+    icon: bifile-text-fill
   - id: publications
     nav: PUBLICATIONS
     title: PUBLICATIONS
+    icon: bifile-text-fill
+  - id: contact
+    nav: CONTACT
+    title: CONTACT
     icon: bifile-text-fill

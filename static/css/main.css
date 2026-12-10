@@ -263,50 +263,83 @@ section .main-body {
     }
 }
 
-/* =========================================
-   MATTHEW'S WEBSITE — MIDNIGHT TEAL THEME
-   ========================================= */
 
+/* ============================================
+   MATTHEW'S WEBSITE
+   MIDNIGHT & TEAL — BALANCED THEME
+   ============================================ */
+
+/* 1. COLOUR VARIABLES */
 :root {
     --h-title-color: #183B4E;
+    --top-section-overlay: 0.48;
 
     --bs-blue: #286477;
     --bs-primary: #286477;
     --bs-primary-rgb: 40, 100, 119;
-
     --bs-link-color: #267E78;
     --bs-link-hover-color: #183B4E;
+    --bs-body-color: #344B54;
+    --bs-body-bg: #FFFFFF;
 
-    --top-section-overlay: 0.48;
+    --theme-navy: #183B4E;
+    --theme-blue: #286477;
+    --theme-teal: #3B9C91;
+    --theme-mint: #EAF3F1;
+    --theme-light: #F5F9F8;
+    --theme-text: #344B54;
 }
 
-/* Main page */
+/* 2. MAIN PAGE */
 body {
-    background: #FFFFFF;
-    color: #344B54;
+    background-color: #FFFFFF;
+    color: var(--theme-text);
 }
 
-/* Navigation */
-.header {
-    border-bottom: 2px solid #3B9C91;
+/* 3. NAVIGATION */
+.header,
+#mainNav {
+    background-color: #FFFFFF;
+    border-bottom: 2px solid var(--theme-teal);
 }
 
-.header .navbar-brand,
-.header .nav-link {
-    color: #183B4E;
+#mainNav .navbar-brand,
+#mainNav .nav-link {
+    color: var(--theme-navy);
 }
 
-.header .nav-link:hover,
-.header .navbar-brand:hover {
-    color: #3B9C91;
+#mainNav .navbar-brand:hover,
+#mainNav .nav-link:hover,
+#mainNav .nav-link.active {
+    color: var(--theme-teal);
 }
 
-/* Section headings */
-section header h2 {
-    color: #183B4E;
+/* 4. HERO / BANNER */
+.top-section {
+    background-color: var(--theme-navy);
 }
 
-/* Profile / introduction section */
+.top-section::before {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(24, 59, 78, 0.68),
+            rgba(38, 100, 119, 0.35)
+        ),
+        linear-gradient(
+            180deg,
+            rgba(24, 59, 78, 0.12),
+            rgba(24, 59, 78, 0.38)
+        );
+}
+
+.top-section h2 {
+    color: #FFFFFF;
+    font-weight: 500;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* 5. ALL ALTERNATING SECTIONS */
 .bg-gradient-primary-to-secondary-light {
     background: linear-gradient(
         135deg,
@@ -315,7 +348,6 @@ section header h2 {
     ) !important;
 }
 
-/* Publications / alternate sections */
 .bg-gradient-primary-to-secondary-gray {
     background: linear-gradient(
         135deg,
@@ -324,17 +356,45 @@ section header h2 {
     ) !important;
 }
 
-/* Links */
+/* 6. SECTION HEADINGS */
+section header h2 {
+    color: var(--theme-navy);
+}
+
+/* 7. BODY TEXT */
+section .main-body {
+    color: var(--theme-text);
+}
+
+/* 8. LINKS */
 a {
     color: #267E78;
     transition: color 0.2s ease;
 }
 
 a:hover {
-    color: #183B4E;
+    color: var(--theme-navy);
 }
 
-/* Footer */
+/* 9. BUTTONS */
+.btn-primary {
+    background-color: var(--theme-blue);
+    border-color: var(--theme-blue);
+}
+
+.btn-primary:hover {
+    background-color: var(--theme-navy);
+    border-color: var(--theme-navy);
+}
+
+/* 10. PROFILE PHOTO */
+#avatar img {
+    border: 3px solid #FFFFFF;
+    border-radius: 8px;
+    box-shadow: 0 5px 18px rgba(24, 59, 78, 0.18);
+}
+
+/* 11. FOOTER */
 .bg-bottom {
     background: linear-gradient(
         120deg,
@@ -343,14 +403,25 @@ a:hover {
     ) !important;
 }
 
-/* Profile image */
-#avatar img {
-    border: 3px solid #FFFFFF;
-    border-radius: 8px;
-}
-
-/* Selection highlight */
+/* 12. TEXT SELECTION */
 ::selection {
     background: #B8DED7;
     color: #183B4E;
+}
+
+/* 13. SMOOTH SECTION TRANSITIONS */
+a,
+.btn {
+    transition: all 0.2s ease;
+}
+
+/* 14. MOBILE NAVIGATION */
+@media (max-width: 991px) {
+    #mainNav .navbar-collapse {
+        background-color: #FFFFFF;
+    }
+
+    #mainNav .nav-link {
+        padding: 10px 0;
+    }
 }
