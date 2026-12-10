@@ -265,80 +265,197 @@ section .main-body {
 
 
 
-/* ============================================
-   FINAL OVERRIDE — MIDNIGHT NAVY & TEAL
-   ============================================ */
+/* ==================================================
+   MATTHEW AMOO — MIDNIGHT NAVY & TEAL
+   Complete website colour theme
+   ================================================== */
 
-/* Main page */
+:root {
+    --h-title-color: #FFFFFF;
+    --top-section-overlay: 0.48;
+
+    --theme-navy: #102B3F;
+    --theme-deep: #133B50;
+    --theme-teal: #164F60;
+    --theme-teal-light: #236B70;
+    --theme-accent: #72C5B9;
+    --theme-text: #D5E5E5;
+    --theme-muted: #B8CED2;
+}
+
+/* 1. GLOBAL BACKGROUND */
 html,
 body {
-    background: #102B3F !important;
-    color: #D5E5E5 !important;
+    background-color: var(--theme-navy) !important;
+    color: var(--theme-text) !important;
 }
 
-/* Navigation bar */
+/* 2. TOP NAVIGATION — REMOVE WHITE */
 .header,
 #mainNav,
-nav.navbar {
-    background: #102B3F !important;
-    border-bottom: 1px solid #367F82 !important;
+nav.navbar,
+.navbar {
+    background: var(--theme-navy) !important;
+    background-color: var(--theme-navy) !important;
+    border-bottom: 1px solid var(--theme-teal-light) !important;
 }
 
-.header *,
-#mainNav * {
-    color: #E5EFF0;
-}
-
-.header a:hover,
-#mainNav a:hover {
-    color: #72C5B9 !important;
-}
-
-/* ALL alternating content sections */
-.bg-gradient-primary-to-secondary-light {
-    background: #102B3F !important;
-}
-
-.bg-gradient-primary-to-secondary-gray {
-    background: #16465A !important;
-}
-
-/* Section headings */
-section header h2,
-section h2 {
-    color: #72C5B9 !important;
-}
-
-/* Paragraphs and lists */
-section p,
-section li,
-section .main-body {
-    color: #D5E5E5 !important;
-}
-
-/* Links */
-section a {
-    color: #72C5B9 !important;
-}
-
-section a:hover {
+/* Navigation text */
+.header .navbar-brand,
+.header .nav-link,
+#mainNav .navbar-brand,
+#mainNav .nav-link,
+.navbar .navbar-brand,
+.navbar .nav-link {
     color: #FFFFFF !important;
 }
 
-/* Footer */
-.bg-bottom {
-    background: #091D2B !important;
+/* Navigation hover */
+.header .nav-link:hover,
+#mainNav .nav-link:hover,
+.navbar .nav-link:hover {
+    color: var(--theme-accent) !important;
 }
 
-/* Profile image */
+/* Mobile navigation */
+.navbar-collapse,
+.navbar-collapse.show {
+    background-color: var(--theme-navy) !important;
+}
+
+/* 3. HERO BANNER */
+.top-section {
+    background-color: var(--theme-navy) !important;
+}
+
+/* Navy and teal photograph overlay */
+.top-section:before {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(16, 43, 63, 0.82),
+            rgba(22, 79, 96, 0.42)
+        ),
+        linear-gradient(
+            180deg,
+            rgba(16, 43, 63, 0.12),
+            rgba(16, 43, 63, 0.48)
+        ) !important;
+}
+
+.top-section h2 {
+    color: #FFFFFF !important;
+}
+
+/* Loading state: no white flash */
+.site-loading .top-section {
+    background: var(--theme-navy) !important;
+}
+
+.site-loading .top-section:before {
+    background: linear-gradient(
+        135deg,
+        rgba(16, 43, 63, 0.85),
+        rgba(22, 79, 96, 0.7)
+    ) !important;
+}
+
+/* 4. ALTERNATING CONTENT SECTIONS */
+
+/* Dark navy sections */
+.bg-gradient-primary-to-secondary-light {
+    background: linear-gradient(
+        135deg,
+        #102B3F 0%,
+        #133B50 100%
+    ) !important;
+}
+
+/* Medium teal sections */
+.bg-gradient-primary-to-secondary-gray {
+    background: linear-gradient(
+        135deg,
+        #164F60 0%,
+        #236B70 100%
+    ) !important;
+}
+
+/* 5. SECTION HEADINGS */
+section header h2,
+section h2 {
+    color: #FFFFFF !important;
+}
+
+/* 6. BODY TEXT */
+section,
+section p,
+section li,
+section .main-body {
+    color: var(--theme-text) !important;
+}
+
+/* Smaller headings */
+section h3,
+section h4,
+section h5 {
+    color: #E5F0F0 !important;
+}
+
+/* 7. LINKS */
+a {
+    color: var(--theme-accent) !important;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #FFFFFF !important;
+}
+
+/* 8. PUBLICATION LINKS */
+section a:hover {
+    text-decoration: underline;
+}
+
+/* 9. PROFILE IMAGE */
 #avatar img {
-    border: 2px solid #72C5B9;
+    border: 2px solid var(--theme-accent);
     border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
 }
 
-/* Loading skeleton */
+/* 10. BUTTONS */
+.btn-primary {
+    background-color: var(--theme-teal-light) !important;
+    border-color: var(--theme-accent) !important;
+    color: #FFFFFF !important;
+}
+
+.btn-primary:hover {
+    background-color: var(--theme-accent) !important;
+    border-color: var(--theme-accent) !important;
+    color: var(--theme-navy) !important;
+}
+
+/* 11. CARDS */
+.card {
+    background-color: #16465A !important;
+    border: 1px solid #367F82 !important;
+    color: var(--theme-text) !important;
+}
+
+/* 12. FOOTER */
+.bg-bottom {
+    background: linear-gradient(
+        120deg,
+        #091D2B,
+        #102B3F
+    ) !important;
+    color: var(--theme-text) !important;
+}
+
+/* 13. LOADING SKELETON — REMOVE WHITE */
 .page-skeleton {
-    background: #102B3F !important;
+    background: var(--theme-navy) !important;
 }
 
 .skeleton-section-light {
@@ -346,5 +463,15 @@ section a:hover {
 }
 
 .skeleton-section-gray {
-    background: #16465A !important;
+    background: #164F60 !important;
+}
+
+.skeleton-block {
+    background: #236B70 !important;
+}
+
+/* 14. TEXT SELECTION */
+::selection {
+    background: var(--theme-accent);
+    color: var(--theme-navy);
 }
