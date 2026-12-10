@@ -264,164 +264,87 @@ section .main-body {
 }
 
 
+
 /* ============================================
-   MATTHEW'S WEBSITE
-   MIDNIGHT & TEAL — BALANCED THEME
+   FINAL OVERRIDE — MIDNIGHT NAVY & TEAL
    ============================================ */
 
-/* 1. COLOUR VARIABLES */
-:root {
-    --h-title-color: #183B4E;
-    --top-section-overlay: 0.48;
-
-    --bs-blue: #286477;
-    --bs-primary: #286477;
-    --bs-primary-rgb: 40, 100, 119;
-    --bs-link-color: #267E78;
-    --bs-link-hover-color: #183B4E;
-    --bs-body-color: #344B54;
-    --bs-body-bg: #FFFFFF;
-
-    --theme-navy: #183B4E;
-    --theme-blue: #286477;
-    --theme-teal: #3B9C91;
-    --theme-mint: #EAF3F1;
-    --theme-light: #F5F9F8;
-    --theme-text: #344B54;
-}
-
-/* 2. MAIN PAGE */
+/* Main page */
+html,
 body {
-    background-color: #FFFFFF;
-    color: var(--theme-text);
+    background: #102B3F !important;
+    color: #D5E5E5 !important;
 }
 
-/* 3. NAVIGATION */
+/* Navigation bar */
 .header,
-#mainNav {
-    background-color: #FFFFFF;
-    border-bottom: 2px solid var(--theme-teal);
+#mainNav,
+nav.navbar {
+    background: #102B3F !important;
+    border-bottom: 1px solid #367F82 !important;
 }
 
-#mainNav .navbar-brand,
-#mainNav .nav-link {
-    color: var(--theme-navy);
+.header *,
+#mainNav * {
+    color: #E5EFF0;
 }
 
-#mainNav .navbar-brand:hover,
-#mainNav .nav-link:hover,
-#mainNav .nav-link.active {
-    color: var(--theme-teal);
+.header a:hover,
+#mainNav a:hover {
+    color: #72C5B9 !important;
 }
 
-/* 4. HERO / BANNER */
-.top-section {
-    background-color: var(--theme-navy);
-}
-
-.top-section::before {
-    background:
-        linear-gradient(
-            90deg,
-            rgba(24, 59, 78, 0.68),
-            rgba(38, 100, 119, 0.35)
-        ),
-        linear-gradient(
-            180deg,
-            rgba(24, 59, 78, 0.12),
-            rgba(24, 59, 78, 0.38)
-        );
-}
-
-.top-section h2 {
-    color: #FFFFFF;
-    font-weight: 500;
-    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
-}
-
-/* 5. ALL ALTERNATING SECTIONS */
+/* ALL alternating content sections */
 .bg-gradient-primary-to-secondary-light {
-    background: linear-gradient(
-        135deg,
-        #FFFFFF 0%,
-        #F5F9F8 100%
-    ) !important;
+    background: #102B3F !important;
 }
 
 .bg-gradient-primary-to-secondary-gray {
-    background: linear-gradient(
-        135deg,
-        #EAF3F1 0%,
-        #F3F7F6 100%
-    ) !important;
+    background: #16465A !important;
 }
 
-/* 6. SECTION HEADINGS */
-section header h2 {
-    color: var(--theme-navy);
+/* Section headings */
+section header h2,
+section h2 {
+    color: #72C5B9 !important;
 }
 
-/* 7. BODY TEXT */
+/* Paragraphs and lists */
+section p,
+section li,
 section .main-body {
-    color: var(--theme-text);
+    color: #D5E5E5 !important;
 }
 
-/* 8. LINKS */
-a {
-    color: #267E78;
-    transition: color 0.2s ease;
+/* Links */
+section a {
+    color: #72C5B9 !important;
 }
 
-a:hover {
-    color: var(--theme-navy);
+section a:hover {
+    color: #FFFFFF !important;
 }
 
-/* 9. BUTTONS */
-.btn-primary {
-    background-color: var(--theme-blue);
-    border-color: var(--theme-blue);
-}
-
-.btn-primary:hover {
-    background-color: var(--theme-navy);
-    border-color: var(--theme-navy);
-}
-
-/* 10. PROFILE PHOTO */
-#avatar img {
-    border: 3px solid #FFFFFF;
-    border-radius: 8px;
-    box-shadow: 0 5px 18px rgba(24, 59, 78, 0.18);
-}
-
-/* 11. FOOTER */
+/* Footer */
 .bg-bottom {
-    background: linear-gradient(
-        120deg,
-        #183B4E,
-        #286477
-    ) !important;
+    background: #091D2B !important;
 }
 
-/* 12. TEXT SELECTION */
-::selection {
-    background: #B8DED7;
-    color: #183B4E;
+/* Profile image */
+#avatar img {
+    border: 2px solid #72C5B9;
+    border-radius: 10px;
 }
 
-/* 13. SMOOTH SECTION TRANSITIONS */
-a,
-.btn {
-    transition: all 0.2s ease;
+/* Loading skeleton */
+.page-skeleton {
+    background: #102B3F !important;
 }
 
-/* 14. MOBILE NAVIGATION */
-@media (max-width: 991px) {
-    #mainNav .navbar-collapse {
-        background-color: #FFFFFF;
-    }
+.skeleton-section-light {
+    background: #102B3F !important;
+}
 
-    #mainNav .nav-link {
-        padding: 10px 0;
-    }
+.skeleton-section-gray {
+    background: #16465A !important;
 }
